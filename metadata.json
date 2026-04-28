@@ -1,0 +1,15 @@
+﻿{
+    "function":  "refresh-disk",
+    "command":  "refresh-disk",
+    "source_profile":  "C:\\Users\\micha\\Documents\\WindowsPowerShell\\Microsoft.PowerShell_profile.ps1",
+    "source_start_line":  11231,
+    "source_end_line":  11309,
+    "source_line_count":  79,
+    "top_rank":  25,
+    "top_rank_line_count":  79,
+    "top_rank_start_line":  11231,
+    "top_rank_end_line":  11309,
+    "extracted_at":  "2026-04-28T03:12:28.3493579+03:00",
+    "repo":  "https://github.com/Michaelunkai/ps-profile-refresh-disk",
+    "script":  "F:\\study\\Learning\\01\\01\\Shells\\powershell\\profile-functions\\windows\\system\\hardware-tools\\RefreshDisk\\Invoke-refresh-disk.ps1"
+}
